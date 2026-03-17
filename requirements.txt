@@ -1,0 +1,5 @@
+# Core processing engine used in Databricks notebooks
+pyspark>=3.5.0
+
+# Reporting requirement (non-Python dependency):
+# Tableau Public is used by uploading exported Gold-layer CSV files manually.

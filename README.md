@@ -15,8 +15,10 @@ Most AI impact predictions are guesswork. This uses actual task-level data to sh
 • Ingests O*NET occupational task database (18k+ tasks across all job categories)
 • Regex-based feature engineering identifies automation-susceptible language patterns
 • PySpark pipeline processes data through Bronze → Silver → Gold medallion layers
-• Tableau dashboard visualizes exposure scores and trends by role, industry, and skill level
+• Gold-layer Delta tables are exported to CSV for Tableau Public
+• Tableau Public dashboard visualizes exposure scores and trends by role, industry, and skill level
 
 ## Get started
 
-Clone the repo and follow the Databricks setup guide. Dashboard connects to processed data via Tableau Server.
+Clone the repo and follow the Databricks notebook flow (Bronze → Silver → Gold).
+Export Gold tables to CSV and upload them to Tableau Public (no direct connector in Tableau Public).
